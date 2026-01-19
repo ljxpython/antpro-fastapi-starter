@@ -1,0 +1,40 @@
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+.claude/
+.codex/
+
+# Logs
+logs/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# SQLite
+backend/app/data/
+
+# Node / frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.umi/
+frontend/src/.umi/
+frontend/.pnp.*
+
+# Yarn
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# Build artifacts
+*.tsbuildinfo
